@@ -1,3 +1,0 @@
-d4176818dfc0d0b19f7c155168b816d6 *./centromeres_hg38.tsv
-acbfcee559de73e22dc6747d5cf6a8ed *./centromeres_hg19.tsv
-214e3c82da1f78c451519b83fd46b8c0 *./README.md
