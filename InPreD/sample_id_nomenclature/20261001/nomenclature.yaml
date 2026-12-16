@@ -1,9 +1,9 @@
 # sample ids consist of 4 sections and 8 elements, with the obligatory dashes serving only as section-separators
 format: "PPPyyyy-Ann-Sxz-Mll"
 # regular expression to be used for sample id parsing in Python
-regex_python: '^(?P<project>[A-Z]{3})(?P<patient>\d{4})-(?P<assay>[DR](?:\d{2}|XX))-(?P<sample>[A-Za-z])(?P<preparation>\d)(?P<replicate>\d)-(?P<material>[A-Z])(?P<tumor>\d{2}|XX)$'
+regex_python: '^(?P<project_code>[A-Z]{3})(?P<patient_code>\d{4})-(?P<assay_type_code>[DR](?:\d{2}|XX))-(?P<sample_type_code>[A-Za-z])(?P<library_preparation_attempt>\d)(?P<biological_replicate>\d)-(?P<sample_material>[A-Z])(?P<tumor_site>\d{2}|XX)$'
 # description of individual sample id elements
-sample_ID_elements:
+sample_id_elements:
   # hospital-specific project
   - title: "project_code"
     # exactly three capital letters
@@ -81,8 +81,8 @@ sample_ID_elements:
       "5": "Sixth try"
       "6": "Seventh try"
       "7": "Eighth try"
-      "8": "Nineth try"
-      "9": "Validation/verification test;"
+      "8": "Ninth try"
+      "9": "Validation/verification test"
   - title: "biological_replicate"
     # exactly one digit
     format_substring: "z"
